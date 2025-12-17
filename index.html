@@ -24,9 +24,11 @@
     <link rel="stylesheet" href="parent.css" />
     <link rel="stylesheet" href="Yeu.css" />
     <link rel="stylesheet" href="Overflow.css" />
+    <link rel="stylesheet" href="Background.css" />
   </head>
 
   <body>
+   <link rel="stylesheet" href="index1.html">
     <div class="parent">
       <div class="child child1">
         <a target="_blank" href="https://codebeautify.org/" class="box">Code</a>
@@ -91,38 +93,8 @@
         <p>Text-transform: lowercase;</p>
         <p>Font-family: Arial, Helvetica, sans-serif;</p>
         <p>Font-style: italic;</p>
-
-        <h2>Phông chữ ( Viết hoa hay nghiêng )</h2>
-        <p>b : Viết hoa cho h1 , h2 , h3 , p</p>
-        <p>u : Thêm *** cho h1 , h2 , h3 , p</p>
-        <p>i : In nghiêng cho h1 , h2 , h3 , p</p>
-        <p>Display: ( block chiếm hết dòng )</p>
-        <p>Display: ( inline thì chiếm vừa đủ nội dung )</p>
-
-        <p>Height: ( Tăng chiều cao )</p>
-        <p>Width: ( Tăng chiều rộng )</p>
-
-        <p>Font-size = ( kích thước chữ )</p>
-        <p>Line-height = ( khoảng cách dòng )</p>
-
-        <p>border-box giúp suy nghĩ đơn giản hơn</p>
-        <p>width: 300px;</p>
-        <p>padding: 20px;</p>
-        <p>Thì bạn biết chắc chắn:</p>
-
-        <p>✔ Luôn = 300px</p>
-        <p>✔ Border không làm to ra</p>
-        <p>✔ Padding cũng không làm to ra</p>
-
-        <p>➡️ Tính toán spacing dễ hơn, layout sạch hơn.</p>
-        <h2>Animation Hình ảnh</h2>
-        <p>opacity: 0 => 100 ( có nhiệm vụ làm mất các hình ảnh)</p>
-        <p>display: none; ( có nhiệm vụ làm mất các hình ảnh)</p>
-        <p>
-          visibity: hidden ( có nhiệm vụ làm mất các hình ảnh nhưng vẫn giữ hình
-          ảnh ở đó)
-        </p>
-        <p>=====> Có chức năng làm Animation</p>
+        
+        
         <h2>Làm nổi bật Chữ , hoặc tìm kiếm Chữ</h2>
         <p>p:hover ( Chọn các thẻ (p) khi di chuột qua )</p>
         <p>a:active ( Chọn các the (a) khi nhấn giữ chuột )</p>
@@ -158,35 +130,30 @@
 
         <p>text-indent: 40px;</p>
         <p>( công dụng của indent : cách đầu dòng 40px )</p>
-        <h2>Tạo ra thanh cuộn xuống dòng</h2>
+        
+        <h2>Thêm phần tử và Chọn dòng đầu tiên</h2>
         <p>
-          Text-shadow: 0px 0px 0px rgba(255 , 0 , 0 ) ( có mục đích tạo bóng
-          hình ảnh ) Thuộc tính Overflow
+          pointer-events: none; ( Có nhiệm vụ khiến hình ảnh không thể tải xuống
+          )
         </p>
-        <p>
-          Overflow:visible ( Thuộc tính mặc định: Hiển thị nội dung vượt cả box
-          chứa)
-        </p>
-        <p>Overflow:hidden ( Ẩn nội dung: khi nội dung vượt qua box chứa )</p>
-        <p>Overflow:scroll ( Tạo thanh cuộn: Luôn hiển thị vùng thanh cuốn )</p>
-        <p>
-          Overflow:auto ( 1. Nếu nội dung ngắn -> không có scroll bar ) ( 2. Nếu
-          nội dung vượt quá box -> Tự động sinh ra )
-        </p>
-        <h2>Display và Position</h2>
-        <p>. display: inline — “nằm chung dòng, không chiếm nguyên hàng”</p>
-        <p>. display: block — “chiếm nguyên hàng”</p>
-        <p>
-          . display: inline-block — “đứng chung dòng như inline, chỉnh kích
-          thước như block”
-        </p>
-        <p>. display: flew — “Giúp các (ảnh, bảng, div) nằm ngang một hàng”</p>
+        <p>p::first-line ( Chọn dòng đầu tiên của thẻ )</p>
+        <p>p::first-letter ( Chọn chữ cái đầu tiên của thẻ )</p>
+        <p>p::selection ( Chọn phần tử vùng đang được bôi đen các thẻ )</p>
+        <p>li::marker ( Chọn các điểm đánh dấu của các phần tử li )</p>
+        <p>p::before ( Thêm phần tử vào đằng trước thẻ )</p>
+        <p>p::after ( Thêm phần tử vào đằng sau thẻ )</p>
 
-        <p>✔ position: static — “mặc định, đứng yên”</p>
-        <p>✔ position: relative — “đứng ở chỗ cũ nhưng có thể di chuyển nhẹ”</p>
-        <p>✔ position: absolute — “bay tự do nhưng dựa vào thằng cha”</p>
-        <p>✔ position: fixed — “dính vào màn hình”</p>
-        <h2>Backgournd Thay đổi khung hình</h2>
+        <p>
+          z-index: 1 , 2 , 3 ( Giúp độ ưu tiên như box 1 2 3 sẽ chèn và xài nó
+          để ưu tiên độ chèn )
+        </p>
+      </div>
+    </div>
+  
+
+    <div class="Back">
+      <div class="Ground">
+        <h2>BackGournd Cách nó hoạt động</h2>
         <p>
           Backgournd-size: containt , cover ( Có nhiệm vụ làm hình ảnh bám vào
           khung hình kể cả Chiều cao , Chiều rộng)
@@ -230,29 +197,63 @@
           đi ( thường hay xài đấy )
         </p>
         <p>Clip-path: Bien Avartar thanh Hinh vuong , tron , hinh chu nhat</p>
-        <h2>Thêm phần tử và Chọn dòng đầu tiên</h2>
+        <h2>Tạo ra thanh cuộn xuống dòng</h2>
         <p>
-          pointer-events: none; ( Có nhiệm vụ khiến hình ảnh không thể tải xuống
-          )
+          Text-shadow: 0px 0px 0px rgba(255 , 0 , 0 ) ( có mục đích tạo bóng
+          hình ảnh ) Thuộc tính Overflow
         </p>
-        <p>p::first-line ( Chọn dòng đầu tiên của thẻ )</p>
-        <p>p::first-letter ( Chọn chữ cái đầu tiên của thẻ )</p>
-        <p>p::selection ( Chọn phần tử vùng đang được bôi đen các thẻ )</p>
-        <p>li::marker ( Chọn các điểm đánh dấu của các phần tử li )</p>
-        <p>p::before ( Thêm phần tử vào đằng trước thẻ )</p>
-        <p>p::after ( Thêm phần tử vào đằng sau thẻ )</p>
-
         <p>
-          z-index: 1 , 2 , 3 ( Giúp độ ưu tiên như box 1 2 3 sẽ chèn và xài nó
-          để ưu tiên độ chèn )
+          Overflow:visible ( Thuộc tính mặc định: Hiển thị nội dung vượt cả box
+          chứa)
         </p>
+        <p>Overflow:hidden ( Ẩn nội dung: khi nội dung vượt qua box chứa )</p>
+        <p>Overflow:scroll ( Tạo thanh cuộn: Luôn hiển thị vùng thanh cuốn )</p>
+        <p>
+          Overflow:auto ( 1. Nếu nội dung ngắn -> không có scroll bar ) ( 2. Nếu
+          nội dung vượt quá box -> Tự động sinh ra )
+        <p>
+          <h2>Animation Hình ảnh</h2>
+        <p>opacity: 0 => 100 ( có nhiệm vụ làm mất các hình ảnh)</p>
+        <p>display: none; ( có nhiệm vụ làm mất các hình ảnh)</p>
+        <p>
+          visibity: hidden ( có nhiệm vụ làm mất các hình ảnh nhưng vẫn giữ hình
+          ảnh ở đó)
+        </p>
+        <p>=====> Có chức năng làm Animation</p>
       </div>
     </div>
-    <div class="TinhYeu">
-      <video class="Yeu Yeu1" controls src="./img/Yeu1.mp4">Yêu 1</video>
-      <video class="Yeu Yeu2" controls src="./img/Yeu2.mp4">Yêu 2</video>
-      <video class="Yeu Yeu3" controls src="./img/Hard1.mp4">Yêu 3</video>
-      <video class="Yeu Yeu4" controls src="./img/Hard3.mp4">Yêu 4</video>
+    <div class="Back1">
+      <div class="Ground1">
+<h2>Display Sẽ có tác dụng gì</h2>
+<p>. display: inline — “nằm chung dòng, không chiếm nguyên hàng”</p>
+        <p>. display: block — “chiếm nguyên hàng”</p>
+        <p>
+          . display: inline-block — “đứng chung dòng như inline, chỉnh kích
+          thước như block”
+        </p>
+        <p>. display: flew — “Giúp các (ảnh, bảng, div) nằm ngang một hàng”</p>
+<img class="display1" src="./img/Inline.jpg" alt="display">
+<img class="display2" src="./img/justify-content-2.jpg" alt="flew box">
+<h2>Position Sẽ có tác dụng gì</h2>
+<p>✔ position: static — “mặc định, đứng yên”</p>
+        <p>✔ position: relative — “đứng ở chỗ cũ nhưng có thể di chuyển nhẹ”</p>
+        <p>✔ position: absolute — “bay tự do nhưng dựa vào thằng cha”</p>
+        <p>✔ position: fixed — “dính vào màn hình”</p>
+        <p>✔ position: sticky — “dính vào h2, p khi kéo xuống sẽ đi theo”</p>
+        <img class="display3" src="./img/position.jpg" alt="position">
+        <h2>Border-box Sẽ có tác dụng ra sao</h2>
+        <p>border-box giúp suy nghĩ đơn giản hơn</p>
+        <p>width: 300px;</p>
+        <p>padding: 20px;</p>
+        <p>Thì bạn biết chắc chắn:</p>
+
+        <p>✔ Luôn = 300px</p>
+        <p>✔ Border không làm to ra</p>
+        <p>✔ Padding cũng không làm to ra</p>
+
+        <p>➡️ Tính toán spacing dễ hơn, layout sạch hơn.</p>
+        <img class="display4" src="./img/box_model.jpg" alt="border-box">
+        </div>
     </div>
   </body>
 </html>
